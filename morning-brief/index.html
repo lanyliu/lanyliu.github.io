@@ -6,143 +6,155 @@
 <title>Morning Brief</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-.bt{background:#F9F9F7;border-bottom:1px solid #E1E1DF}
-.bb{background:#FCFCFB}
-.c{max-width:860px;margin:0 auto;padding:48px 24px}
-.dd{font-size:14px;color:#6B6A63;letter-spacing:.03em;margin-bottom:10px}
-h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:40px;font-weight:400;line-height:1.25;color:#2E2C27;margin-bottom:32px}
-.tr{width:100%;margin-bottom:28px}
-.tr svg{width:100%;height:auto;display:block}
-.acts{display:flex}
-.act{flex:1;position:relative;padding:0 16px}
-.act:not(:last-child)::after{content:'';position:absolute;right:0;top:0;bottom:0;width:1px;background:#E4E3DC}
-.act:first-child{padding-left:0}
-.act:last-child{padding-right:0}
-.at{font-size:14px;font-weight:700;color:#2E2C27;margin-bottom:6px}
-.ad{font-size:14px;color:#6B6A63;line-height:1.5}
-.sh{font-size:15px;font-weight:600;color:#2E2C27;margin-bottom:20px;letter-spacing:.01em}
-.sb{margin-top:40px}
-.sb:first-child{margin-top:0}
-.it{margin-bottom:20px;padding-left:28px;position:relative}
-.in{position:absolute;left:0;top:2px;font-size:13px;color:#B4B3A8;font-variant-numeric:tabular-nums}
-.tt{font-size:15px;font-weight:600;line-height:1.4;margin-bottom:4px}
+body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.top{background:#F9F9F7;border-bottom:1px solid #E1E1DF}
+.wrap{max-width:860px;margin:0 auto;padding:48px 24px}
+.day{font-size:13px;color:#6B6A63;letter-spacing:.05em;margin-bottom:14px}
+h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:40px;line-height:1.3;font-weight:400;color:#2E2C27;margin-bottom:36px}
+.terrain{display:block;width:100%;margin-bottom:28px}
+.acts{display:flex;gap:0}
+.act{flex:1;padding:14px 20px 0 0}
+.act+.act{border-left:1px solid #E4E3DC;padding-left:20px}
+.act-time{font-size:14px;font-weight:700;color:#2E2C27;margin-bottom:5px}
+.act-desc{font-size:14px;color:#6B6A63;line-height:1.6}
+.bot .wrap{padding-top:40px;padding-bottom:56px}
+h2{font-size:15px;font-weight:600;color:#2E2C27;letter-spacing:.02em;margin:40px 0 18px}
+.bot h2:first-child{margin-top:0}
+.item{display:flex;gap:14px;margin-bottom:20px}
+.num{font-size:14px;color:#B4B3A8;min-width:16px;text-align:right;padding-top:2px;font-variant-numeric:tabular-nums}
+.bd{flex:1}
+.tt{font-size:15px;font-weight:600;color:#2E2C27;line-height:1.45;margin-bottom:4px}
 .tt a{color:#2E2C27;text-decoration:none}
-.tt a:hover{text-decoration:underline}
-.ib{font-size:14px;color:#6B6A63;line-height:1.6}
-.ib a{color:#6B6A63;text-decoration:underline;text-decoration-color:#B4B3A8;text-underline-offset:2px}
-.ib a:hover{color:#2E2C27}
-.cl{font-size:14px;color:#6B6A63;margin-top:24px;margin-bottom:8px;line-height:1.6}
+.dd{font-size:14px;color:#6B6A63;line-height:1.65}
+.dd a{color:#6B6A63;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#D0CFC6}
+.dd a:hover{color:#2E2C27}
+.calm{font-size:14px;color:#6B6A63;line-height:1.6;margin-top:8px}
+.hint{font-size:13px;color:#B4B3A8;margin-top:28px;line-height:1.5}
 @media(max-width:640px){
 h1{font-size:30px}
-.c{padding:32px 16px}
-.acts{flex-direction:column}
-.act{padding:12px 0;border-bottom:1px solid #E4E3DC}
-.act:not(:last-child)::after{display:none}
-.act:last-child{border-bottom:none}
-.act:first-child{padding-top:0}
+.wrap{padding:32px 16px}
+.acts{flex-direction:column;gap:0}
+.act{padding:12px 0 0}
+.act+.act{border-left:none;border-top:1px solid #E4E3DC;padding-left:0;margin-top:4px}
 }
 </style>
 </head>
 <body>
-<div class="bt"><div class="c">
-<div class="dd">Saturday · November 28, 2026</div>
-<h1>九點收工，Lany，剩下的週六全是空白。</h1>
-<div class="tr">
-<svg viewBox="0 0 840 170" xmlns="http://www.w3.org/2000/svg">
-<path d="M0,138 C30,137 55,133 80,127 C95,122 110,119 130,124 C150,129 180,135 250,138 C380,140 520,139 660,138 C750,137 800,137 840,137" fill="none" stroke="#2E2C27" stroke-width="2" stroke-linecap="round"/>
-<circle cx="105" cy="120" r="7" fill="#2E2C27"/>
-<circle cx="500" cy="62" r="12" fill="none" stroke="#C6613F" stroke-width="1.5"/>
-<line x1="500" y1="44" x2="500" y2="39" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="500" y1="80" x2="500" y2="85" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="482" y1="62" x2="477" y2="62" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="518" y1="62" x2="523" y2="62" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="488" y1="50" x2="484" y2="46" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="512" y1="74" x2="516" y2="78" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="512" y1="50" x2="516" y2="46" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="488" y1="74" x2="484" y2="78" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
+<div class="top">
+<div class="wrap">
+<div class="day">Sunday · 11月29日 2026</div>
+<h1>下午整塊在衡享，Lany，上午你可以慢慢用。</h1>
+<svg class="terrain" viewBox="0 0 840 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,143 C120,143 200,143 255,141 C285,137 310,115 340,85 C360,65 380,50 400,47 C420,45 440,47 455,52 C475,62 505,100 530,130 C548,143 580,147 660,147 L840,147" stroke="#2E2C27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(140,126)" stroke="#C6613F" stroke-width="1.5" stroke-linecap="round" fill="none"><circle r="7"/><line x1="-12" y1="0" x2="-9" y2="0"/><line x1="9" y1="0" x2="12" y2="0"/><line x1="0" y1="-12" x2="0" y2="-9"/><line x1="-8" y1="-8" x2="-6" y2="-6"/><line x1="6" y1="-6" x2="8" y2="-8"/></g>
+<circle cx="400" cy="47" r="11" fill="#FCFCFB" stroke="#2E2C27" stroke-width="2"/>
+<circle cx="385" cy="50" r="7" fill="#FCFCFB" stroke="#2E2C27" stroke-width="2"/>
+<circle cx="416" cy="46" r="8" fill="#FCFCFB" stroke="#2E2C27" stroke-width="2"/>
 </svg>
-</div>
 <div class="acts">
-<div class="act"><div class="at">8 – 9 AM</div><div class="ad">行事曆上唯一一件事：下載影片。</div></div>
-<div class="act"><div class="at">9 AM – 3 PM</div><div class="ad">六小時沒有任何會議或邀約。</div></div>
-<div class="act"><div class="at">3 PM onward</div><div class="ad">傍晚空著，沒有安排。</div></div>
+<div class="act">
+<div class="act-time">8 AM – 12:30 PM</div>
+<div class="act-desc">整個上午沒有排程，衡享的課 12:30 才開始。</div>
 </div>
-</div></div>
-
-<div class="bb"><div class="c">
-
-<div class="sb">
-<div class="sh">需要你處理</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://www.google.com/calendar/event?eid=Y2dyM2VwOW42a3NqY2I5ajY4czY4YjlrY3BnajJiOXA2OHI2NmJiMmM4cW00b3BoNjBzM2FwaGxjayBsYW55bGl1MTIyQG0&ctz=Asia/Taipei">明天下午三件事疊在一起</a></div>
-<div class="ib">瑜伽私人課 12:30–5 PM 還標著問號，同一段有拿鑰匙 2:15 和衡享 2:30，<a href="https://www.google.com/calendar/event?eid=Y2dyM2VwOW42a3NqY2I5ajY4czY4YjlrY3BnajJiOXA2OHI2NmJiMmM4cW00b3BoNjBzM2FwaGxjayBsYW55bGl1MTIyQG0&ctz=Asia/Taipei">在你的行事曆上</a>。如果私人課確定，時間重疊需要釐清。</div>
+<div class="act">
+<div class="act-time">12:30 – 5 PM</div>
+<div class="act-desc">衡享佔滿整個下午，中間有個快閃差事。</div>
+</div>
+<div class="act">
+<div class="act-time">5 PM 之後</div>
+<div class="act-desc">五點有個 RED 提醒，之後整晚空著，明天傍晚有 Zoom 和瑜伽。</div>
 </div>
 </div>
-
-<p class="cl">信箱和聊天工具目前沒有連線，接上後早報能看見更多。</p>
-
-<div class="sb">
-<div class="sh">遠端 / 接案機會</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://arc.dev/en-tw/remote-jobs">Arc.dev 多筆 AI 遠端接案對台灣開放</a></div>
-<div class="ib">Senior Audio ML Engineer（freelance, PyTorch/ONNX）、交易系統 Python 工程師（需香港時區重疊）和 Data Scientist（全職遠端），<a href="https://arc.dev/en-tw/remote-jobs">在 Arc.dev 台灣頁面上</a>。</div>
-</div>
-<div class="it">
-<span class="in">2</span>
-<div class="tt"><a href="https://digidai.github.io/2026/11/27/ziprecruiter-ai-hiring-plans-pay-raises-2027/">AI 職缺佔比從 4% 升至 7.4%</a></div>
-<div class="ib">ZipRecruiter 十一月雇主調查：30% 預期 AI 增加編制（去年 19%），61% 已在擴編；批判性思考是雇主認為最缺的技能，佔 44%，<a href="https://digidai.github.io/2026/11/27/ziprecruiter-ai-hiring-plans-pay-raises-2027/">據 DigiDAI 分析</a>。</div>
 </div>
 </div>
 
-<div class="sb">
-<div class="sh">每日 AI 大事</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk">Claude 導入 SynthID-Text 文字浮水印</a></div>
-<div class="ib">Anthropic 為八月後的模型搭載不可見浮水印，符合歐盟 AI 法案透明度規範，偵測權限限監管機構與事實查核組織；部分開發者擔心交付程式碼被標記而退訂，<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk">據 DEV Community 彙整</a>。</div>
-</div>
-<div class="it">
-<span class="in">2</span>
-<div class="tt"><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk">OS-Omni 跨六平台 AI Agent 實測發表</a></div>
-<div class="ib">涵蓋 Windows、macOS、iOS、Android 等六系統加跨裝置工作流，Claude Opus 5.5 以 68.5% 領先但行動平台落後人類逾 25 百分點，已被 NeurIPS 2026 接收，<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk">據 DEV Community 彙整</a>。</div>
-</div>
-<div class="it">
-<span class="in">3</span>
-<div class="tt"><a href="https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure">Google 要求 AI Agent 走 MCP 通道</a></div>
-<div class="ib">2027 年二月起 Gmail、Drive、Docs 的 AI Agent 存取須透過 Workspace MCP Server，搭配 Agent Registry 身份驗證與 Model Armor 過濾，<a href="https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure">據 RIO Rundown</a>。</div>
+<div class="bot">
+<div class="wrap">
+
+<h2>需要你處理</h2>
+<div class="item">
+<div class="num">1</div>
+<div class="bd">
+<div class="tt"><a href="https://www.google.com/calendar/event?eid=NjBzMzZkcjVjZGltY2I5cDYwcG00YjlrNzRwbThiOXA2dGkzaWI5ZzY4cDM4ZDFrY2tyajhwMzVjYyBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">拿鑰匙要掐好時間</a></div>
+<div class="dd">14:15 有十五分鐘去拿鑰匙，<a href="https://www.google.com/calendar/event?eid=NjBzMzZkcjVjZGltY2I5cDYwcG00YjlrNzRwbThiOXA2dGkzaWI5ZzY4cDM4ZDFrY2tyajhwMzVjYyBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">在你的日曆上</a>，衡享瑜伽私人課正在進行，要算好離開和回來的銜接。</div>
 </div>
 </div>
 
-<div class="sb">
-<div class="sh">AI 職涯階梯</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://www.kornferry.com/about-us/press/korn-ferry-report-ai-isnt-eliminating-the-entry-level-job-its-redefining-it">81% 組織計劃增加初階招聘</a></div>
-<div class="ib">Korn Ferry「Class of 2030」研究，5,000 人跨 13 國調查：76% 認為入門職位不會消失，初階工作內容正從執行轉向 AI 輔助的研究、合成分析與判斷，<a href="https://www.kornferry.com/about-us/press/korn-ferry-report-ai-isnt-eliminating-the-entry-level-job-its-redefining-it">據 Korn Ferry 新聞稿</a>。</div>
+<p class="calm">沒有什麼剛處理好需要看一眼的事。</p>
+<p class="hint">目前只連了日曆，接上信箱或聊天工具就能看未讀和待回覆。</p>
+
+<h2>遠端 / 接案機會</h2>
+<div class="item">
+<div class="num">1</div>
+<div class="bd">
+<div class="tt"><a href="https://bestreviewinsight.com/insights/ai-freelance-jobs-upwork-2026">AI 接案量升但每件單價在降</a></div>
+<div class="dd">Upwork Q3 AI 技能接案金額年增 55% 至季度 $112M，不過每件合約單價下滑 13%，溢價從兩年前 44% 收窄至 34%，<a href="https://bestreviewinsight.com/insights/ai-freelance-jobs-upwork-2026">據 BRI 整理</a>。</div>
+</div>
+</div>
+<div class="item">
+<div class="num">2</div>
+<div class="bd">
+<div class="tt"><a href="https://www.secondtalent.com/resources/7-best-freelance-platforms-ai-developers/">資深 ML 工程接案行情已有定價</a></div>
+<div class="dd">Lemon.io Q3 資深 ML 工程師時薪中位 $48–74，Arc.dev 與 Second Talent 提供亞太區遠端配對，<a href="https://www.secondtalent.com/resources/7-best-freelance-platforms-ai-developers/">Second Talent 整理</a>。</div>
+</div>
+</div>
+<div class="item">
+<div class="num">3</div>
+<div class="bd">
+<div class="tt"><a href="https://freehire.me/roles/ml-ai/taiwan">台灣有遠端 AI 職缺正在招</a></div>
+<div class="dd">川圖徵資料科學家（部分遠端）、采鑛數據科技徵 AI 實習（全遠端），<a href="https://freehire.me/roles/ml-ai/taiwan">在 Freehire 上</a>。</div>
 </div>
 </div>
 
-<div class="sb">
-<div class="sh">地端 AI</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://iottechnews.com/news/siemens-edge-ai-industrial-automation/">Siemens 工業邊緣 AI 閉迴路連接 PLC</a></div>
-<div class="ib">SPS 2026 展出 Industrial Edge 透過 PROFINET 連接 SIMATIC S7 控制器做即時 AI 推論，Audi 工廠已用於焊接飛濺偵測；模型在本地 GPU 推論，無需常態雲端連線，<a href="https://iottechnews.com/news/siemens-edge-ai-industrial-automation/">據 IoT Tech News</a>。</div>
+<h2>每日 AI 大事</h2>
+<div class="item">
+<div class="num">1</div>
+<div class="bd">
+<div class="tt"><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">OpenAI Dots 代理擴大至 Plus 訂戶</a></div>
+<div class="dd">自主代理可充當個人購物助手並操作數位錢包，<a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">AI Agents Directory 十一月 28 日報導</a>。</div>
+</div>
+</div>
+<div class="item">
+<div class="num">2</div>
+<div class="bd">
+<div class="tt"><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">Meta 在英國推出 Muse 個人代理</a></div>
+<div class="dd">整合隱私控制與零售功能，定位消費級 AI 助手，<a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">十一月 28 日報導</a>。</div>
+</div>
+</div>
+<div class="item">
+<div class="num">3</div>
+<div class="bd">
+<div class="tt"><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">Microsoft 發表 Agent 365</a></div>
+<div class="dd">統一管理微軟與第三方 AI 代理的平台，<a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">十一月 27 日公布</a>。</div>
+</div>
+</div>
+<div class="item">
+<div class="num">4</div>
+<div class="bd">
+<div class="tt"><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">Mozilla 把 Mistral Small 4 加入 Firefox</a></div>
+<div class="dd">Smart Window 讓使用者在瀏覽器內選擇本地開源模型，<a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026">十一月 27 日宣布</a>。</div>
 </div>
 </div>
 
-<div class="sb">
-<div class="sh">資料分析師 / 資料科學家職涯</div>
-<div class="it">
-<span class="in">1</span>
-<div class="tt"><a href="https://news.cnyes.com/news/id/6670110">資料分析師職缺季增三成，AI 技能需求外溢</a></div>
-<div class="ib">1111 與資策會 2027 白皮書：資料分析師 +30.30%，AI Agent 相關從 Q1 的 32 筆到 Q3 的 144 筆；SQL（1,061 筆）和 Python（786 筆）為最高需求技能，AI 招聘正擴散至化學製造（+74%）與倉儲物流（+45%），<a href="https://news.cnyes.com/news/id/6670110">據鉅亨網報導</a>。</div>
+<h2>AI 職涯階梯</h2>
+<div class="item">
+<div class="num">1</div>
+<div class="bd">
+<div class="tt"><a href="https://www.pin.com/blog/engineering-manager-ic-switch-study/">近一成五工程主管五年內回頭做 IC</a></div>
+<div class="dd">64,000 份履歷分析顯示 78% 在不同公司完成轉換，管理階段中位 2.25 年，Gallup 主管投入度從 31% 降至 22%，<a href="https://www.pin.com/blog/engineering-manager-ic-switch-study/">在 Pin.com 研究中</a>。</div>
 </div>
 </div>
 
-</div></div>
+<h2>地端 AI</h2>
+<div class="item">
+<div class="num">1</div>
+<div class="bd">
+<div class="tt"><a href="https://geotoolbox.ai/blog/best-open-source-llms">開源模型品質逼近閉源三到四個月</a></div>
+<div class="dd">Artificial Analysis v4.3.2 十月數據中 MiMo-V2.6-Pro 以 46.3 領先開源榜，消費級 24GB 顯卡可跑 Gemma 4 26B 量化版，<a href="https://geotoolbox.ai/blog/best-open-source-llms">Geotoolbox 十一月盤點</a>。</div>
+</div>
+</div>
+
+</div>
+</div>
 </body>
 </html>
