@@ -1,150 +1,166 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>晨間簡報 · 十二月八日</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Brief – 2026-12-09</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
-.top{background:#F9F9F7;border-bottom:1px solid #E1E1DF}
-.bot{background:#FCFCFB;padding-bottom:56px}
-.w{max-width:860px;margin:0 auto;padding:0 24px}
-.dd{color:#6B6A63;font-size:13px;letter-spacing:.03em;padding-top:48px;margin-bottom:8px}
-h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:40px;font-weight:600;line-height:1.25;color:#2E2C27;margin-bottom:32px}
-.terrain{width:100%;height:auto;display:block;margin-bottom:28px}
-.acts{display:flex;padding-bottom:48px}
-.act{flex:1;padding:0 20px;border-left:1px solid #E4E3DC}
-.act:first-child{border-left:none;padding-left:0}
-.act:last-child{padding-right:0}
-.at{font-size:14px;font-weight:700;color:#2E2C27;margin-bottom:4px}
-.ad{font-size:14px;color:#6B6A63;line-height:1.5}
-.sec{padding:36px 0}
-.sec+.sec{border-top:1px solid #E4E3DC}
-.sec:first-child{padding-top:40px}
-.sh{font-size:13px;font-weight:600;letter-spacing:.04em;color:#2E2C27;margin-bottom:20px}
-.it{margin-bottom:16px;padding-left:28px;position:relative}
-.it:last-child{margin-bottom:0}
-.nu{position:absolute;left:0;top:1px;font-size:13px;color:#B4B3A8;font-variant-numeric:tabular-nums}
-.tt{font-size:15px;font-weight:600;color:#2E2C27;margin-bottom:3px}
-.tt a{color:#2E2C27;text-decoration:none}
-.tt a:hover{text-decoration:underline}
-.sn{font-size:14px;color:#6B6A63;line-height:1.5}
-.sn a{color:#6B6A63;text-decoration:underline;text-decoration-color:#E4E3DC;text-underline-offset:2px}
-.sn a:hover{color:#2E2C27;text-decoration-color:#2E2C27}
+body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+.band-top{background:#F9F9F7}
+.band-bottom{background:#FCFCFB;border-top:1px solid #E1E1DF}
+.wrap{max-width:860px;margin:0 auto;padding:48px 32px}
+.daydate{font-size:14px;color:#6B6A63;letter-spacing:.03em;margin-bottom:14px}
+h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:40px;font-weight:600;line-height:1.3;color:#2E2C27;margin-bottom:36px}
+.terrain{display:block;width:100%;margin-bottom:28px}
+.acts{display:flex;gap:0}
+.act{flex:1;padding:0 24px;border-left:1px solid #E4E3DC}
+.act:first-child{padding-left:0;border-left:none}
+.act-time{font-size:14px;font-weight:700;color:#2E2C27;margin-bottom:6px}
+.act-body{font-size:14px;color:#6B6A63;line-height:1.6}
+.section-label{font-size:18px;font-weight:600;color:#2E2C27;margin:44px 0 20px}
+.items{list-style:none;counter-reset:item}
+.items li{position:relative;padding-left:28px;margin-bottom:22px}
+.items li::before{counter-increment:item;content:counter(item);position:absolute;left:0;top:1px;font-size:14px;color:#B4B3A8;font-weight:500}
+.item-title{font-size:15px;font-weight:600;color:#2E2C27;text-decoration:none;display:block;margin-bottom:4px}
+.item-title:hover{text-decoration:underline}
+.item-body{font-size:14px;color:#6B6A63;line-height:1.6}
+.item-body a{color:#6B6A63;text-decoration:underline;text-decoration-color:#D4D3CC;text-underline-offset:2px}
+.item-body a:hover{text-decoration-color:#6B6A63}
+.src-tag{font-size:12px;color:#B4B3A8;margin-top:3px}
 @media(max-width:640px){
 h1{font-size:30px}
+.wrap{padding:32px 20px}
 .acts{flex-direction:column}
-.act{border-left:none;border-top:1px solid #E4E3DC;padding:16px 0}
+.act{padding:16px 0;border-left:none;border-top:1px solid #E4E3DC}
 .act:first-child{border-top:none;padding-top:0}
-.w{padding:0 16px}
 }
 </style>
 </head>
 <body>
-<div class="top">
-<div class="w">
-<p class="dd">星期二 · 十二月八日 2026</p>
-<h1>三堂課連到十一點，Lany，兩段空白是你的</h1>
+
+<div class="band-top">
+<div class="wrap">
+
+<p class="daydate">星期三 · 12月9日 2026</p>
+<h1>下午滿到五點，Lany，十一點還空著。</h1>
+
 <svg class="terrain" viewBox="0 0 840 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M0,132 C12,130 22,110 40,78 C50,60 58,52 70,46 C82,42 110,38 142,38 C168,39 192,46 225,58 C250,72 278,118 300,132 C318,128 340,98 360,70 C375,74 400,80 425,83 C450,85 480,85 510,87 C530,90 555,105 580,118 C605,130 640,138 660,138 C680,137 710,125 735,108 C748,100 758,93 765,90 C772,93 785,102 800,112 C818,124 832,131 840,132" stroke="#2E2C27" stroke-width="2" stroke-linecap="round"/>
-<circle cx="60" cy="52" r="9" fill="#2E2C27"/>
-<circle cx="130" cy="39" r="7" fill="#2E2C27"/>
-<circle cx="192" cy="46" r="9" fill="#2E2C27"/>
-<circle cx="360" cy="70" r="9" fill="#2E2C27"/>
-<circle cx="450" cy="85" r="6" fill="#2E2C27"/>
-<circle cx="510" cy="87" r="6" fill="#2E2C27"/>
-<circle cx="765" cy="90" r="9" fill="#2E2C27"/>
-<g fill="none" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round">
-<path d="M252,65 Q256,59 260,65"/>
-<path d="M267,57 Q272,50 277,57"/>
-<path d="M258,73 Q261,69 264,73"/>
-</g>
+<!-- terrain stroke -->
+<path d="M 0,152 C 15,150 32,144 50,138 C 62,134 76,146 87,148 C 108,140 138,118 153,110 C 172,100 202,135 220,143 C 248,150 272,148 290,144 C 302,136 312,78 320,42 C 326,28 340,32 360,45 C 385,56 430,62 487,62 C 530,60 555,56 575,64 C 595,85 610,122 625,135 C 642,142 662,118 687,93 C 702,78 732,76 753,84 C 772,94 805,135 820,143 C 833,150 838,153 840,155" stroke="#2E2C27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- clay tension squiggle under overlap -->
+<path d="M 306,60 Q 320,73 334,60 Q 348,49 360,60" stroke="#C6613F" stroke-width="1.5" stroke-linecap="round"/>
+
+<!-- dot: 帳務 08:00 (grey, free/transparent) -->
+<circle cx="50" cy="138" r="7" fill="#B4B3A8"/>
+
+<!-- dot: 小瑜 10:00 -->
+<circle cx="153" cy="110" r="8" fill="#2E2C27"/>
+
+<!-- overlap: 頭等艙 + 民權西 12:30 (hollow, intersecting) -->
+<circle cx="326" cy="37" r="10" fill="#F9F9F7" stroke="#2E2C27" stroke-width="2"/>
+<circle cx="342" cy="35" r="10" fill="#F9F9F7" stroke="#2E2C27" stroke-width="2"/>
+
+<!-- dot: 拿印章 18:00 -->
+<circle cx="687" cy="93" r="7" fill="#2E2C27"/>
+
+<!-- dot: 小班哈達 19:00 -->
+<circle cx="753" cy="84" r="8" fill="#2E2C27"/>
 </svg>
+
 <div class="acts">
 <div class="act">
-<div class="at">7:30 – 10:45 AM</div>
-<div class="ad">從早晨瑜伽到 Niguma 三堂接力，九點前有半小時換場</div>
+<div class="act-time">8 AM – 12:30 PM</div>
+<div class="act-body">八點整理老屋帳務，十點小瑜的身體療癒，十一點後有一個半小時的空檔。</div>
 </div>
 <div class="act">
-<div class="at">12:30 – 4 PM</div>
-<div class="ad">頌缽陰瑜伽結束接著取紅酒包、刻印章兩件跑腿</div>
+<div class="act-time">12:30 – 5 PM</div>
+<div class="act-body">十二點半起整個下午都排在教課上，五點前不會鬆手。</div>
 </div>
 <div class="act">
-<div class="at">7:15 PM onward</div>
-<div class="ad">youc 收尾的頌缽陰瑜伽，八點一刻之後整晚空了</div>
+<div class="act-time">6 – 8 PM</div>
+<div class="act-body">六點出門拿印章，七點回家教小班哈達。明天七點半有早晨瑜伽。</div>
 </div>
 </div>
+
 </div>
 </div>
-<div class="bot">
-<div class="w">
-<div class="sec">
-<div class="sh">需要你處理</div>
-<div class="it">
-<span class="nu">1</span>
-<div class="tt"><a href="https://www.google.com/calendar/event?eid=NzJqbjA1ajRqZm0xOWVhbDVnZHQ0YnVqODlfMjAyNjEyMDlUMDAwMDAwWiBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">老屋帳務明早八點</a></div>
-<div class="sn">明天八點要更新帳務，十點三刻空出來的一個半小時可以先整理本週數字，<a href="https://www.google.com/calendar/event?eid=NzJqbjA1ajRqZm0xOWVhbDVnZHQ0YnVqODlfMjAyNjEyMDlUMDAwMDAwWiBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">在你的日曆上</a></div>
+
+<div class="band-bottom">
+<div class="wrap">
+
+<p class="section-label">需要你處理</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://www.google.com/calendar/event?eid=NDUzcGptaG44bWwzMDNuY2UzZWk0YnE4Z2wgbGFueWxpdTEyMkBt&ctz=Asia/Taipei">十二點半兩個行程重疊</a>
+<div class="item-body">頭等艙和民權西瑜伽私人課都從 12:30 開始，<a href="https://www.google.com/calendar/event?eid=Nm9wajhwMWg3MG82Y2JiMzcwbzY4YjlrNnNxM2diYjJjOHI2NGJiNjY0cTMycGI0NzBxM2djOXA2ZyBsYW55bGl1MTIyQG0&ctz=Asia/Taipei">日曆上</a>是兩個不同的行程。</div>
+</li>
+</ol>
+
+<p class="section-label">遠端 / 接案機會</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://dev.to/prostyropor_data/who-is-hiring-ai-engineers-in-december-2026-746-companies-from-openai-to-spacex-1hde">十二月 746 家公司招 AI/ML 人才</a>
+<div class="item-body">3,822 個活躍職缺中有 250 家接受遠端，前線部署工程師是最搶手的職稱，<a href="https://dev.to/prostyropor_data/who-is-hiring-ai-engineers-in-december-2026-746-companies-from-openai-to-spacex-1hde">Dev.to 統計</a>。</div>
+</li>
+<li>
+<a class="item-title" href="https://arc.dev/remote-jobs?countryCode=TW">台灣可申請的遠端自由接案 AI 職缺</a>
+<div class="item-body">AI 整合工程師、資深後端/資料工程師等職位皆為全球遠端、時薪制，<a href="https://arc.dev/remote-jobs?countryCode=TW">Arc.dev 列出</a>。</div>
+</li>
+</ol>
+
+<p class="section-label">每日 AI 大事</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://www.minimax.io">MiniMax M4 多模態 MoE 登場</a>
+<div class="item-body">2.74T 總參數、66B 活躍、1M token 上下文窗口，稀疏注意力加 KV-cache 卸載至 SSD，<a href="https://www.minimax.io">MiniMax 公布</a>。</div>
+</li>
+<li>
+<a class="item-title" href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-federal-legislation/">Microsoft 呼籲國會立 AI 安全法</a>
+<div class="item-body">Brad Smith 要求國會賦予政府暫停或延遲危險前沿模型發布的權力，<a href="https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-federal-legislation/">Microsoft 官方部落格</a>。</div>
+</li>
+<li>
+<a class="item-title" href="https://www.gov.uk/government/consultations/ai-chatbots-and-the-online-safety-act">英國擬將獨立 AI 聊天機器人納管</a>
+<div class="item-body">七週公眾諮詢啟動，計畫將不聯網、不分享內容的聊天機器人納入線上安全法，<a href="https://www.gov.uk/government/consultations/ai-chatbots-and-the-online-safety-act">GOV.UK 公告</a>。</div>
+</li>
+</ol>
+
+<p class="section-label">追蹤來源</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://www.aiposthub.com/">Claude for Excel 官方外掛實戰教學</a>
+<div class="item-body">Anthropic 推出 Microsoft 365 外掛，可追蹤儲存格引用、除錯公式、稽核財務模型，<a href="https://www.aiposthub.com/">AI郵報 12月8日</a>。</div>
+</li>
+<li>
+<a class="item-title" href="https://www.aiposthub.com/">開源 AI Agent 總目錄懶人包</a>
+<div class="item-body">awesome-ai-agents-2026 整理 agent 框架、記憶層、沙箱與 MCP 工具鏈，<a href="https://www.aiposthub.com/">AI郵報 12月8日</a>。</div>
+</li>
+</ol>
+
+<p class="section-label">AI 職涯階梯</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://fourweekmba.com/state-of-ai-talent/">AI 招聘重心從研究轉向部署</a>
+<div class="item-body">39 家 AI 公司追蹤中客戶端角色五週成長 7.8%，同期研究職缺下降 10.7%，前線部署工程從實驗室擴散到新創與諮詢公司，<a href="https://fourweekmba.com/state-of-ai-talent/">FourWeekMBA 報告</a>。</div>
+</li>
+</ol>
+
+<p class="section-label">地端 AI</p>
+<ol class="items">
+<li>
+<a class="item-title" href="https://itbrief.co.nz/story/nvidia-expands-local-ai-stack-with-security-clustering">NVIDIA 擴展 DGX Spark 本機 AI 堆疊</a>
+<div class="item-body">Sync app 支援八台叢集池化記憶體跑大模型，OpenShell 加入安全沙箱，Nemotron 4 Super 專攻長時程 agent，同步開放 Linux 實驗版支援，<a href="https://itbrief.co.nz/story/nvidia-expands-local-ai-stack-with-security-clustering">IT Brief 報導</a>。</div>
+</li>
+<li>
+<a class="item-title" href="https://recentmodel.com/">Ultra Labs 推出 sub-1 GB 邊緣指令模型</a>
+<div class="item-body">360M 和 135M 參數兩款指令模型加 33M 嵌入模型，低延遲邊緣推論與本機向量搜尋，Apache-2.0 與 MIT 授權，<a href="https://recentmodel.com/">Local AI Release Board 收錄</a>。</div>
+</li>
+</ol>
+
 </div>
 </div>
-<div class="sec">
-<div class="sh">遠端/接案機會</div>
-<div class="it">
-<span class="nu">1</span>
-<div class="tt"><a href="https://arc.dev/en-tw/remote-jobs">Arc.dev 徵 SLM 微調自由工作者</a></div>
-<div class="sn">台灣可申請的遠端接案，工作內容為小型語言模型微調與部署，時薪制彈性排程，<a href="https://arc.dev/en-tw/remote-jobs">在 Arc.dev 上</a></div>
-</div>
-<div class="it">
-<span class="nu">2</span>
-<div class="tt"><a href="https://www.shareuhack.com/zh-TW/posts/remote-job-platforms-taiwan-guide-2026">2026 台灣遠端接案平台完整指南</a></div>
-<div class="sn">涵蓋 Toptal、Upwork 到本地平台的報酬範圍與申請門檻，十二月更新，<a href="https://www.shareuhack.com/zh-TW/posts/remote-job-platforms-taiwan-guide-2026">在 Shareuhack 上</a></div>
-</div>
-<div class="it">
-<span class="nu">3</span>
-<div class="tt"><a href="https://arc.dev/en-tw/remote-jobs">Arc.dev 資料科學家遠端全職</a></div>
-<div class="sn">多筆遠端資料科學職缺接受台灣申請，部分標明 APAC 時區優先，<a href="https://arc.dev/en-tw/remote-jobs">在 Arc.dev 上</a></div>
-</div>
-</div>
-<div class="sec">
-<div class="sh">每日 AI 大事</div>
-<div class="it">
-<span class="nu">1</span>
-<div class="tt"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/">DatologyAI 完成一億美元 B 輪</a></div>
-<div class="sn">專注 AI 訓練資料品質篩選與策展，Lightspeed 領投，估值約十億美元，<a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/">the neuron 報導</a></div>
-</div>
-<div class="it">
-<span class="nu">2</span>
-<div class="tt"><a href="https://the-decoder.com/cohere-releases-open-source-model-that-tops-speech-recognition-benchmarks/">Cohere 開源 Transcribe 2 語音模型</a></div>
-<div class="sn">在多項語音辨識基準超越 Whisper，Apache 2.0 授權可自建部署，<a href="https://the-decoder.com/cohere-releases-open-source-model-that-tops-speech-recognition-benchmarks/">the decoder 報導</a></div>
-</div>
-<div class="it">
-<span class="nu">3</span>
-<div class="tt"><a href="https://daily.rclabs.in/day/2026-12-08">NYT 報導 AI 公司收取加密貨幣</a></div>
-<div class="sn">紐約時報指 Anthropic 與 OpenAI 接受特定企業客戶以加密貨幣支付 API 費用，<a href="https://daily.rclabs.in/day/2026-12-08">RC Labs 彙整</a></div>
-</div>
-<div class="it">
-<span class="nu">4</span>
-<div class="tt"><a href="https://daily.rclabs.in/day/2026-12-08">Viktor 完成一億美元工業 AI 融資</a></div>
-<div class="sn">聚焦製造與能源領域數位分身的工業 AI 平台，Iconiq 領投 B 輪，<a href="https://daily.rclabs.in/day/2026-12-08">RC Labs 彙整</a></div>
-</div>
-</div>
-<div class="sec">
-<div class="sh">AI 職涯階梯</div>
-<div class="it">
-<span class="nu">1</span>
-<div class="tt"><a href="https://www.kdnuggets.com/?p=211093">跨平台資料科學薪資全景比較</a></div>
-<div class="sn">BLS 中位數 $112-120K、Glassdoor 均值 $156K、Levels.fyi 中位 $185K，GenAI/LLM 專長溢價 20-40% 達 $200-400K+，入門 $84-105K 資深 $160-230K，<a href="https://www.kdnuggets.com/?p=211093">在 KDnuggets 上</a></div>
-</div>
-</div>
-<div class="sec">
-<div class="sh">資料分析師/資料科學家職涯</div>
-<div class="it">
-<span class="nu">1</span>
-<div class="tt"><a href="https://faqs.tw/career-data-scientist">台灣 DA/DS 薪資光譜完整拆解</a></div>
-<div class="sn">200+ 筆 LinkedIn 與 CakeResume 數據，DA 起薪 44K 五年 110K 資深 190K，DS 65-180K，ML 工程 80-200K，碩士加薪 15-25K，<a href="https://faqs.tw/career-data-scientist">在 faqs.tw 上</a></div>
-</div>
-</div>
-</div>
-</div>
+
 </body>
 </html>
