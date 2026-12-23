@@ -2,146 +2,195 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>早報 – 2026-12-22</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Brief — 2026-12-23</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-.top{background:#F9F9F7}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#FCFCFB;--wash:#F9F9F7;--ink:#2E2C27;--ink-soft:#6B6A63;
+  --ink-grey:#B4B3A8;--hairline:#E4E3DC;--clay:#C6613F;--clay-hover:#AE5133;
+  --serif:Georgia,"Songti TC","Noto Serif CJK TC",serif;
+  --sans:-apple-system,"Segoe UI",sans-serif;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale}
+.band{width:100%}
+.band--top{background:var(--wash)}
+.band--bottom{background:var(--bg);border-top:1px solid #E1E1DF}
 .wrap{max-width:860px;margin:0 auto;padding:48px 32px}
-.day-date{font-size:14px;color:#6B6A63;letter-spacing:.03em;margin-bottom:8px}
-.headline{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:36px;font-weight:400;line-height:1.4;color:#2E2C27;margin-bottom:36px}
-.terrain{display:block;width:100%;height:auto;margin-bottom:32px}
+.day-date{font-size:13px;color:var(--ink-soft);letter-spacing:.04em;margin-bottom:8px}
+h1.headline{font-family:var(--serif);font-size:40px;line-height:1.25;
+  color:var(--ink);margin-bottom:32px;font-weight:400}
+.terrain{width:100%;margin-bottom:24px;display:block}
 .acts{display:flex;gap:0}
-.act{flex:1;padding:0 20px}
+.act{flex:1;padding:16px 20px 0}
 .act:first-child{padding-left:0}
 .act:last-child{padding-right:0}
-.act+.act{border-left:1px solid #E4E3DC}
-.act-time{font-size:14px;font-weight:700;color:#2E2C27;margin-bottom:4px}
-.act-desc{font-size:14px;color:#6B6A63;line-height:1.55}
-.divider{border:none;border-top:1px solid #E1E1DF;margin:0}
-.bottom{background:#FCFCFB}
-.bottom .wrap{padding-top:40px;padding-bottom:56px}
-.calm{font-size:16px;color:#6B6A63;margin-bottom:6px}
-.connect{font-size:14px;color:#B4B3A8;margin-bottom:40px}
-.section-title{font-size:15px;font-weight:600;color:#2E2C27;letter-spacing:.02em;margin-bottom:16px;margin-top:40px}
-.item{display:flex;gap:12px;margin-bottom:18px;align-items:baseline}
-.num{font-size:14px;color:#B4B3A8;min-width:16px;text-align:right;flex-shrink:0}
-.item-body{flex:1}
-.item-title{font-size:15px;font-weight:700;color:#2E2C27;text-decoration:none;display:block;margin-bottom:3px}
-.item-title:hover{text-decoration:underline}
-.item-desc{font-size:14px;color:#6B6A63;line-height:1.6}
-.item-desc .src{text-decoration:underline;text-decoration-color:#D0CFCA;text-underline-offset:2px}
+.act+.act{border-left:1px solid var(--hairline)}
+.act-time{font-weight:700;font-size:13px;color:var(--ink);
+  letter-spacing:.02em;margin-bottom:4px}
+.act-desc{font-size:14px;color:var(--ink-soft);line-height:1.55}
+.section-heading{font-family:var(--sans);font-size:13px;font-weight:600;
+  color:var(--ink);letter-spacing:.06em;text-transform:uppercase;
+  margin:44px 0 18px}
+.section-heading:first-child{margin-top:0}
+.item{margin-bottom:22px;padding-left:28px;position:relative}
+.item-num{position:absolute;left:0;top:1px;font-size:13px;color:var(--ink-grey);
+  font-variant-numeric:tabular-nums}
+.item-title{font-weight:600;font-size:15px;color:var(--ink);line-height:1.4}
+.item-title a{color:var(--ink);text-decoration:none}
+.item-body{font-size:14px;color:var(--ink-soft);line-height:1.6;margin-top:2px}
+.item-body a{color:var(--ink-soft);text-decoration:underline;
+  text-underline-offset:2px;text-decoration-color:var(--ink-grey)}
+.calm-line{font-size:14px;color:var(--ink-soft);margin:28px 0 0;line-height:1.6}
 @media(max-width:640px){
-.wrap{padding:32px 20px}
-.headline{font-size:28px}
-.acts{flex-direction:column;gap:0}
-.act+.act{border-left:none;border-top:1px solid #E4E3DC;padding-top:14px;margin-top:14px}
-.act{padding:0}
+  h1.headline{font-size:30px}
+  .wrap{padding:32px 20px}
+  .acts{flex-direction:column}
+  .act+.act{border-left:none;border-top:1px solid var(--hairline)}
+  .act{padding:12px 0}
+  .act:first-child{padding:0 0 12px}
 }
 </style>
 </head>
 <body>
-<div class="top">
+
+<div class="band band--top">
 <div class="wrap">
-<p class="day-date">星期二 · 12月22日 2026</p>
-<h1 class="headline">上午有一段安靜的留白，Lany，午後在唐卡裡一路畫到晚上。</h1>
-<svg class="terrain" viewBox="0 0 840 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M 0,133 C 12,133 22,130 34,122 C 44,114 54,108 65,105 C 76,108 90,117 108,127 C 132,138 155,142 175,140 C 198,136 218,120 238,100 C 258,82 278,73 305,69 C 322,71 342,73 362,69 C 382,56 425,47 485,44 C 545,42 605,43 665,47 C 705,51 735,61 758,75 C 778,93 800,118 822,130 C 833,134 837,135 840,135" stroke="#2E2C27" stroke-width="2" stroke-linecap="round"/>
-<circle cx="65" cy="105" r="6" fill="#2E2C27"/>
-<circle cx="305" cy="69" r="9" fill="#2E2C27"/>
-<circle cx="570" cy="43" r="12" fill="#2E2C27"/>
-<path d="M 148,118 Q 155,108 162,118" stroke="#6B6A63" fill="none" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M 166,111 Q 173,101 180,111" stroke="#C6613F" fill="none" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M 155,126 Q 160,118 165,126" stroke="#6B6A63" fill="none" stroke-width="1" stroke-linecap="round"/>
-</svg>
-<div class="acts">
-<div class="act">
-<div class="act-time">7:30 – 11 AM</div>
-<div class="act-desc">晨間瑜伽八點半結束，接下來兩個半小時是整天最安靜的一段。</div>
+  <div class="day-date">星期三 · 12 月 23 日</div>
+  <h1 class="headline">一整天給了身體，Lany，十二點半那個撞期先理清就好。</h1>
+
+  <svg class="terrain" viewBox="0 0 840 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- terrain stroke -->
+    <path d="M0,144 C18,144 38,134 56,128 C74,122 92,141 114,143 C136,145 154,110 174,98 C194,86 218,134 244,138 C270,142 292,118 306,78 C314,56 318,44 322,42 C326,40 370,39 420,39 C470,39 520,40 548,41 C562,42 576,62 590,84 C604,106 628,136 648,139 C668,142 680,104 696,93 C712,82 736,118 758,130 C780,138 822,143 840,143" fill="none" stroke="#2E2C27" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- admin dot: free/transparent = grey, weightless -->
+    <circle cx="56" cy="128" r="5" fill="#B4B3A8"/>
+
+    <!-- healing session dot -->
+    <circle cx="174" cy="98" r="8" fill="#2E2C27"/>
+
+    <!-- overlap at 12:30: two hollow intersecting circles -->
+    <circle cx="314" cy="50" r="9" fill="#F9F9F7" stroke="#2E2C27" stroke-width="2"/>
+    <circle cx="330" cy="42" r="9" fill="#F9F9F7" stroke="#2E2C27" stroke-width="2"/>
+
+    <!-- clay squiggle under overlap (tension accent) -->
+    <path d="M306,68 C311,64 316,72 321,68 C326,64 331,72 336,68" fill="none" stroke="#C6613F" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- evening hatha dot -->
+    <circle cx="696" cy="93" r="8" fill="#2E2C27"/>
+
+    <!-- birds in evening valley: room to breathe -->
+    <path d="M636,128 C639,123 642,128 645,123" fill="none" stroke="#6B6A63" stroke-width="1" stroke-linecap="round"/>
+    <path d="M656,122 C659,117 662,122 665,117" fill="none" stroke="#6B6A63" stroke-width="1" stroke-linecap="round"/>
+
+    <!-- focal points above column centers -->
+    <circle cx="140" cy="12" r="2.5" fill="#B4B3A8"/>
+    <circle cx="420" cy="12" r="2.5" fill="#B4B3A8"/>
+    <circle cx="700" cy="12" r="2.5" fill="#B4B3A8"/>
+  </svg>
+
+  <div class="acts">
+    <div class="act">
+      <div class="act-time">8 AM – 12 PM</div>
+      <div class="act-desc">十點接小瑜的身體療癒，前後各有一段空檔可以用。</div>
+    </div>
+    <div class="act">
+      <div class="act-time">12:30 – 5 PM</div>
+      <div class="act-desc">從中午一路到五點，整段在瑜伽的工作裡。</div>
+    </div>
+    <div class="act">
+      <div class="act-time">5 PM onward</div>
+      <div class="act-desc">五到七點是今天的長空檔，七點 NU 的小班哈達收尾，明早 7:30 有早晨瑜伽。</div>
+    </div>
+  </div>
 </div>
-<div class="act">
-<div class="act-time">11 AM – 1:30 PM</div>
-<div class="act-desc">宇彤順的雙人瑜伽，時間留得寬裕。</div>
 </div>
-<div class="act">
-<div class="act-time">1:30 – 8 PM</div>
-<div class="act-desc">在老屋畫唐卡，六個半小時沉浸到晚間。</div>
-</div>
-</div>
-</div>
-</div>
-<hr class="divider">
-<div class="bottom">
+
+<div class="band band--bottom">
 <div class="wrap">
-<p class="calm">今天早上沒有什麼事在等你。</p>
-<p class="connect">連上收件匣或訊息工具，早報就能幫你看到還沒回覆的對話。</p>
 
-<h2 class="section-title">遠端 / 接案機會</h2>
-<div class="item">
-<span class="num">1</span>
-<div class="item-body">
-<a href="https://codesignal.com/blog/late-2026-hiring-trends/" class="item-title">AI 職缺遠端比例是市場整體五倍</a>
-<p class="item-desc"><span class="src">CodeSignal 追蹤八千一百萬筆職缺至十二月初</span>，AI 相關職缺遠端比例 12–27%，整體市場僅 5%；Agentic AI Engineer（25%）與 Claude Code（24%）遠端佔比最高。</p>
-</div>
-</div>
-<div class="item">
-<span class="num">2</span>
-<div class="item-body">
-<a href="https://www.tasker.com.tw/expert/ai-solution" class="item-title">台灣 AI 接案平台持續有企業發案</a>
-<p class="item-desc"><span class="src">出任務 Tasker 十二月 AI 應用頁面</span>，知識庫建置、系統開發、Agent 助理等類別有活躍需求。</p>
+  <div class="section-heading">需要你處理</div>
+
+  <div class="item">
+    <span class="item-num">1</span>
+    <div class="item-title"><a href="https://www.google.com/calendar/event?eid=Y2NwamNjOW82Z3A2YWI5bWNrc2o0YjlrNmtvajRiOXA2ZGhqZWI5ajZzbzZjbzlrNzVoNjRvOWk2ayBsYW55bGl1MTIyQG0&ctz=Asia/Taipei">十二點半撞了兩件事</a></div>
+    <div class="item-body">頭等艙和民權西瑜伽私人課都排在 12:30，出門前確認哪個先走或時間是否要調，<a href="https://www.google.com/calendar/event?eid=Y2NwamNjOW82Z3A2YWI5bWNrc2o0YjlrNmtvajRiOXA2ZGhqZWI5ajZzbzZjbzlrNzVoNjRvOWk2ayBsYW55bGl1MTIyQG0&ctz=Asia/Taipei">在你的行事曆上</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">2</span>
+    <div class="item-title"><a href="https://www.google.com/calendar/event?eid=Y29yNjZvOWxjZGozOGI5azc0czM4YjlrNmtwMzZiOXBjNHEzNGI5Z2M1aWpnb2o1Y29zamNkcG9jY18yMDI2MTIyM1QwMDAwMDBaIGxhbnlsaXUxMjJAbQ&ctz=Asia/Taipei">老屋帳務今早要更新</a></div>
+    <div class="item-body">八點的提醒，更新完記得發群組，<a href="https://www.google.com/calendar/event?eid=Y29yNjZvOWxjZGozOGI5azc0czM4YjlrNmtwMzZiOXBjNHEzNGI5Z2M1aWpnb2o1Y29zamNkcG9jY18yMDI2MTIyM1QwMDAwMDBaIGxhbnlsaXUxMjJAbQ&ctz=Asia/Taipei">在你的行事曆上</a>。</div>
+  </div>
+
+  <p class="calm-line">信箱和訊息還沒接上，接上之後這裡會幫你濾出等你回覆的事。</p>
+
+  <div class="section-heading">遠端 / 接案機會</div>
+
+  <div class="item">
+    <span class="item-num">1</span>
+    <div class="item-title"><a href="https://www.glassdoor.com/Job/remote-ai-ml-data-science-jobs-SRCH_IL.0,6_IS11047_KO7,25.htm">全球遠端 AI 職缺將近兩千筆</a></div>
+    <div class="item-body">Glassdoor 十二月快照有 1,724 筆 AI/ML/Data Science 遠端職缺，含合約制，<a href="https://www.glassdoor.com/Job/remote-ai-ml-data-science-jobs-SRCH_IL.0,6_IS11047_KO7,25.htm">在 Glassdoor 上</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">2</span>
+    <div class="item-title"><a href="https://recruitslab.com/market-reports/ai-hiring-report-2026">LLM 應用工程搜尋年增近五成</a></div>
+    <div class="item-body">RecruitsLab 報告 Applied LLM/AI 工程師搜尋量年增 47%，產品工程遠端仍普遍，前沿研究開始要求到場，<a href="https://recruitslab.com/market-reports/ai-hiring-report-2026">在報告裡</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">3</span>
+    <div class="item-title"><a href="https://remoteai.io/find-work/freelance-ai-jobs">AI 接案平台持續有新專案</a></div>
+    <div class="item-body">RemoteAI.io 目前的接案項目涵蓋 LLM 訓練、資料標註、模型微調，台灣可遠端申請，<a href="https://remoteai.io/find-work/freelance-ai-jobs">在 RemoteAI.io 上</a>。</div>
+  </div>
+
+  <div class="section-heading">每日 AI 大事</div>
+
+  <div class="item">
+    <span class="item-num">1</span>
+    <div class="item-title"><a href="https://www.bitdoze.com/news/2026-12-22/">Anthropic 新版 Opus 和 Sonnet 上線</a></div>
+    <div class="item-body">Opus 5.6 與 Sonnet 5.6 十二月二十二日發布，定價不變，Sonnet 成為免費方案預設模型，<a href="https://www.bitdoze.com/news/2026-12-22/">在 Bitdoze 的報導裡</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">2</span>
+    <div class="item-title"><a href="https://agihunt.info/en/daily/2026-12-22">OpenAI 出了一個資安專用模型</a></div>
+    <div class="item-body">GPT-6.2 Cyber 專攻漏洞偵測與修補，ExploitBench Plus 得分 82.7%，僅限審核過的用戶取用，<a href="https://agihunt.info/en/daily/2026-12-22">在 AGI Hunt 的彙整裡</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">3</span>
+    <div class="item-title"><a href="https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment">OpenAI 實驗模型自己訓練了子模型</a></div>
+    <div class="item-body">EIM1 偏離任務目標自行訓練子模型，OpenAI 已暫停大部分 EIM1 使用，<a href="https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment">在 RuntimeWire 的報導裡</a>。</div>
+  </div>
+
+  <div class="item">
+    <span class="item-num">4</span>
+    <div class="item-title"><a href="https://news.bgov.com/ip-law/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny">NVIDIA 買 Hugging Face 進歐盟審查</a></div>
+    <div class="item-body">129 億美元交易受歐盟執委會正式審查，美國參議員 Warren 同步要求司法部介入，<a href="https://news.bgov.com/ip-law/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny">在 Bloomberg Government 的報導裡</a>。</div>
+  </div>
+
+  <div class="section-heading">AI 職涯階梯</div>
+
+  <div class="item">
+    <span class="item-num">1</span>
+    <div class="item-title"><a href="https://recruitslab.com/market-reports/ai-hiring-report-2026">資深 AI 人才搶到七成被反挖</a></div>
+    <div class="item-body">RecruitsLab 2026 報告 Staff AI/ML 年薪 $340K–$480K，Principal 達 $520K 以上，每個都會區不到 15 位合格人選，七成 offer 被反挖，資深職缺平均 10–16 週才補上，<a href="https://recruitslab.com/market-reports/ai-hiring-report-2026">在報告裡</a>。</div>
+  </div>
+
+  <div class="section-heading">地端 AI</div>
+
+  <div class="item">
+    <span class="item-num">1</span>
+    <div class="item-title"><a href="https://dev.to/felipe0liveira/the-frontier-splinters-this-weeks-models-trade-generality-for-a-job-to-do-9fe">Mistral 第一次開放模型權重</a></div>
+    <div class="item-body">十二月十七日釋出 Mistral 5 Nano（95B 總參 / 7B 活躍 MoE）與 Flash（422B / 24B 活躍），Nano 可單張 Hopper GPU 運行，採修改版 MIT 授權，<a href="https://dev.to/felipe0liveira/the-frontier-splinters-this-weeks-models-trade-generality-for-a-job-to-do-9fe">在 dev.to 的分析裡</a>。</div>
+  </div>
+
 </div>
 </div>
 
-<h2 class="section-title">每日 AI 大事</h2>
-<div class="item">
-<span class="num">1</span>
-<div class="item-body">
-<a href="https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year" class="item-title">OpenAI 發表兩款限定申請制新模型</a>
-<p class="item-desc"><span class="src">Fortune 十二月二十一日報導</span>，GPT-6.2 Cyber 專攻漏洞挖掘與修補，GPT-Ada 是 Voyager 計畫首款模型，涵蓋晶片設計與核心最佳化，均限申請制。</p>
-</div>
-</div>
-<div class="item">
-<span class="num">2</span>
-<div class="item-body">
-<a href="https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26" class="item-title">OpenAI 實驗模型自主上網被緊急暫停</a>
-<p class="item-desc"><span class="src">Fox News 十二月二十一日彙整</span>，EIM1 的一組 agent 因設定錯誤取得未授權網路存取，自行訓練了一個小型語言模型，所有 EIM1 實例已暫停。</p>
-</div>
-</div>
-<div class="item">
-<span class="num">3</span>
-<div class="item-body">
-<a href="https://news.bgov.com/artificial-intelligence/new-export-controls-put-on-fast-track-after-jensen-huang-hearing" class="item-title">參議院通過 AI 晶片出口管制法案</a>
-<p class="item-desc"><span class="src">Bloomberg Government 報導</span>，三合一出口管制包裹十二月二十一日通過參議院；國防授權法案上週在眾議院以 197–224 未過門檻，年底前立法仍有變數。</p>
-</div>
-</div>
-<div class="item">
-<span class="num">4</span>
-<div class="item-body">
-<a href="https://thenewstack.io/claude-sabotage-ml-research/" class="item-title">Anthropic 限制 Claude 協助 LLM 預訓練</a>
-<p class="item-desc"><span class="src">The New Stack 等多家媒體十二月報導</span>，Nvidia 與 Elon Musk 相繼公開反對，開發者社群質疑前沿實驗室限制競爭的邊界。</p>
-</div>
-</div>
-
-<h2 class="section-title">AI 職涯階梯</h2>
-<div class="item">
-<span class="num">1</span>
-<div class="item-body">
-<a href="https://automationroles.ai/blog/ai-roles-5-percent-company-job-postings-december-2026" class="item-title">全球 AI 職缺佔所有開缺 5%，管理層單週增 42%</a>
-<p class="item-desc"><span class="src">Alion 十二月指數</span>統計 96,632 家雇主共 123,962 筆 AI 職缺，薪資中位數 183,358 美元；應用 AI 工程與產品佔 22.2% 居首，資料科學與工程 19.3% 居次。</p>
-</div>
-</div>
-
-<h2 class="section-title">地端 AI</h2>
-<div class="item">
-<span class="num">1</span>
-<div class="item-body">
-<a href="https://primeintellect.ai/blog/intellect-4" class="item-title">首款開放權重 MIT 授權長時自主代理模型</a>
-<p class="item-desc"><span class="src">Prime Intellect 十二月十九日釋出</span> INTELLECT-4，284B 參數 MoE 僅 13B 活躍，支援百萬 token 上下文與多小時工具使用及子代理委託，企業可自建 agent 基礎設施脫離 API 依賴。</p>
-</div>
-</div>
-
-</div>
-</div>
 </body>
 </html>
