@@ -1,169 +1,118 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>早報 · 2026-12-24</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Brief · 2026-12-25</title>
 <style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-.band-top{background:#F9F9F7;border-bottom:1px solid #E1E1DF}
-.inner{max-width:860px;margin:0 auto;padding:48px 32px 40px}
-.band-bot .inner{padding:40px 32px 64px}
-.day{font-size:13px;color:#6B6A63;letter-spacing:.4px;margin-bottom:10px}
-h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:38px;font-weight:400;line-height:1.35;color:#2E2C27;margin-bottom:28px}
-.terrain{margin-bottom:28px}
-.terrain svg{width:100%;height:auto;display:block}
-.acts{display:grid;grid-template-columns:1fr 1fr 1fr}
-.act{padding:0 20px}
-.act:first-child{padding-left:0}
-.act:last-child{padding-right:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FCFCFB;color:#2E2C27;font-family:-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.top{background:#F9F9F7;border-bottom:1px solid #E1E1DF}
+.w{max-width:860px;margin:0 auto;padding:48px 28px}
+.dd{font-size:14px;color:#6B6A63;letter-spacing:.03em;margin-bottom:10px}
+h1{font-family:Georgia,"Songti TC","Noto Serif CJK TC",serif;font-size:40px;font-weight:400;line-height:1.3;color:#2E2C27;margin-bottom:36px}
+svg.t{display:block;width:100%;height:auto;margin-bottom:28px}
+.acts{display:flex}
+.act{flex:1;padding:16px 12px 0}
 .act+.act{border-left:1px solid #E4E3DC}
-.act-t{font-size:13px;font-weight:600;color:#2E2C27;margin-bottom:5px}
-.act-d{font-size:13.5px;color:#6B6A63;line-height:1.55}
-h2{font-family:-apple-system,"Segoe UI",sans-serif;font-size:12px;font-weight:600;color:#6B6A63;text-transform:uppercase;letter-spacing:1.5px;margin:44px 0 18px}
-h2:first-child{margin-top:0}
-.item{display:flex;gap:14px;margin-bottom:18px}
-.n{font-size:13px;color:#B4B3A8;min-width:18px;padding-top:2px;text-align:right}
-.bd{flex:1}
-.t{font-size:15px;font-weight:600;color:#2E2C27;margin-bottom:3px;line-height:1.4}
-.t a{color:inherit;text-decoration:none}
-.t a:hover{text-decoration:underline}
-.d{font-size:13.5px;color:#6B6A63;line-height:1.6}
-.d a{color:#6B6A63;text-decoration:underline;text-decoration-color:#D8D7D0;text-underline-offset:2px}
-.d a:hover{text-decoration-color:#6B6A63}
-.src{margin-bottom:11px;font-size:13.5px;color:#6B6A63;line-height:1.6}
-.src b{color:#2E2C27;font-weight:600}
-.src a{color:#6B6A63;text-decoration:underline;text-decoration-color:#D8D7D0;text-underline-offset:2px}
-.src a:hover{text-decoration-color:#6B6A63}
-.calm{font-size:13.5px;color:#B4B3A8;margin:6px 0 0}
+.at{font-size:13px;font-weight:700;color:#2E2C27;margin-bottom:6px}
+.ad{font-size:14px;color:#6B6A63;line-height:1.55}
+.bot .w{padding-top:40px;padding-bottom:56px}
+.sh{font-size:15px;font-weight:600;color:#2E2C27;letter-spacing:.02em;margin:36px 0 16px}
+.sh:first-child{margin-top:0}
+.it{margin-bottom:18px;padding-left:28px;position:relative}
+.n{position:absolute;left:0;top:1px;font-size:13px;color:#B4B3A8;font-variant-numeric:tabular-nums}
+.tt{font-size:15px;font-weight:600;color:#2E2C27;line-height:1.4;margin-bottom:3px}
+.tt a{color:inherit;text-decoration:none}
+.bd{font-size:14px;color:#6B6A63;line-height:1.6}
+.bd a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.nl{font-size:14px;color:#6B6A63;line-height:1.7;margin-bottom:8px;padding-left:28px;position:relative}
+.nl a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.hint{font-size:13px;color:#B4B3A8;margin-top:24px;line-height:1.6}
 @media(max-width:640px){
-.inner{padding:32px 20px 28px}
-.band-bot .inner{padding:28px 20px 48px}
-h1{font-size:28px}
-.acts{grid-template-columns:1fr}
-.act+.act{border-left:none;border-top:1px solid #E4E3DC;padding-top:14px;margin-top:14px}
-.act{padding:0}
+h1{font-size:30px}
+.w{padding:32px 20px}
+.acts{flex-direction:column}
+.act+.act{border-left:none;border-top:1px solid #E4E3DC}
+.act{padding:14px 0}
 }
 </style>
 </head>
 <body>
-<div class="band-top"><div class="inner">
-<p class="day">星期四 · 十二月二十四日 2026</p>
-<h1>Lany，今天在三堂瑜伽中間塞了方同學和幾本要還的書。</h1>
-<div class="terrain">
-<svg viewBox="0 0 840 170" xmlns="http://www.w3.org/2000/svg">
-<path d="M0,138 C35,138 65,88 105,55 C130,38 155,85 185,118 C210,138 240,140 258,135 C268,128 274,115 276,108 C280,98 300,115 325,100 C342,80 355,62 361,58 C372,52 415,53 446,52 C465,50 505,47 525,46 C550,47 578,82 605,112 C628,135 652,140 675,135 C692,125 703,78 709,62 C715,48 738,88 762,118 C785,140 815,138 840,132" fill="none" stroke="#2E2C27" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="105" cy="55" r="8" fill="#2E2C27"/>
-<circle cx="276" cy="108" r="6" fill="#2E2C27"/>
-<circle cx="361" cy="58" r="9" fill="#2E2C27"/>
-<circle cx="446" cy="52" r="8" fill="#2E2C27"/>
-<circle cx="525" cy="46" r="11" fill="#2E2C27"/>
-<circle cx="709" cy="62" r="8" fill="#2E2C27"/>
-<g transform="translate(758,22)" opacity="0.8">
-<line x1="0" y1="0" x2="0" y2="-13" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="0" y1="0" x2="9" y2="-9" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="0" y1="0" x2="-9" y2="-9" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="0" y1="0" x2="12" y2="-2" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<line x1="0" y1="0" x2="-12" y2="-2" stroke="#C6613F" stroke-width="1.3" stroke-linecap="round"/>
-<circle cx="0" cy="-15" r="1.6" fill="#C6613F"/>
-<circle cx="11" cy="-11" r="1.4" fill="#C6613F"/>
-<circle cx="-11" cy="-11" r="1.4" fill="#C6613F"/>
-<circle cx="14" cy="-3" r="1.2" fill="#C6613F"/>
-<circle cx="-14" cy="-3" r="1.2" fill="#C6613F"/>
-</g>
+<div class="top"><div class="w">
+<div class="dd">星期五 · 2026年12月25日</div>
+<h1>聖誕節只排了兩件事，Lany，中間的五個小時是你的。</h1>
+<svg class="t" viewBox="0 0 840 170" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,140 C30,140 65,133 100,120 C115,112 135,122 160,135 C200,143 260,142 340,140 C380,139 410,132 430,120 C445,112 460,124 490,136 C560,143 700,141 800,140 L840,140" stroke="#2E2C27" stroke-width="1.8" fill="none"/>
+<circle cx="100" cy="120" r="7" fill="#2E2C27"/>
+<circle cx="430" cy="120" r="7" fill="#2E2C27"/>
+<g transform="translate(270,80)"><circle r="5" fill="#C6613F"/><g stroke="#C6613F" stroke-width="1.2" stroke-linecap="round"><line x1="0" y1="-9" x2="0" y2="-14"/><line x1="7.8" y1="-4.5" x2="12.1" y2="-7"/><line x1="7.8" y1="4.5" x2="12.1" y2="7"/><line x1="0" y1="9" x2="0" y2="14"/><line x1="-7.8" y1="4.5" x2="-12.1" y2="7"/><line x1="-7.8" y1="-4.5" x2="-12.1" y2="-7"/></g></g>
 </svg>
-</div>
 <div class="acts">
-<div class="act">
-<div class="act-t">7:30 – 11 AM</div>
-<div class="act-d">七點半在 Jing7 開始早晨瑜伽，做完有兩個半小時空著。</div>
-</div>
-<div class="act">
-<div class="act-t">11 AM – 5 PM</div>
-<div class="act-d">還書接衷瑜慢慢流，再跟方同學午餐加台大散步。</div>
-</div>
-<div class="act">
-<div class="act-t">5 PM onward</div>
-<div class="act-d">歇兩個小時，七點到 no.6 上哈達瑜伽。</div>
-</div>
+<div class="act"><div class="at">8 – 9 AM</div><div class="ad">九點前的短行程，之後早晨就空下來。</div></div>
+<div class="act"><div class="at">9 AM – 2 PM</div><div class="ad">五個小時沒有任何安排，聖誕節在家。</div></div>
+<div class="act"><div class="at">2 PM 之後</div><div class="ad">一小時的準備工作，完成後整晚自由。</div></div>
 </div>
 </div></div>
 
-<div class="band-bot"><div class="inner">
-<h2>需要你處理</h2>
-<div class="item">
-<span class="n">1</span>
-<div class="bd">
-<div class="t">明天回家前記得帶戶口名簿</div>
-<div class="d"><a href="https://calendar.google.com">行事曆上</a>明早八點的行程，今晚先放進包裡。</div>
-</div>
-</div>
-<p class="calm">連結信箱或通訊軟體，早報可以幫你留意哪些訊息還沒回。</p>
+<div class="bot"><div class="w">
+<div class="sh" style="margin-top:0">需要你處理</div>
 
-<h2>遠端 / 接案機會</h2>
-<div class="item">
-<span class="n">1</span>
-<div class="bd">
-<div class="t"><a href="https://www.ziprecruiter.com/Jobs/Ai-Freelance-Remote">AI freelance 遠端時薪 $24–$57，聖誕週仍在徵</a></div>
-<div class="d"><a href="https://www.ziprecruiter.com/Jobs/Ai-Freelance-Remote">ZipRecruiter 十二月快照</a>，涵蓋 data labeling、prompt engineering 到模型微調。</div>
-</div>
-</div>
-<div class="item">
-<span class="n">2</span>
-<div class="bd">
-<div class="t"><a href="https://arc.dev/en-tw/remote-jobs">APAC 可投遞的 AI 與 DS 遠端職缺持續上架</a></div>
-<div class="d"><a href="https://arc.dev/en-tw/remote-jobs">Arc.dev</a>、<a href="https://remoteai.io">RemoteAI</a>、<a href="https://www.opentrain.ai/jobs">OpenTrain</a> 十二月持續有 freelance 和全職遠端機會，台灣可投遞。</div>
-</div>
+<div class="it"><span class="n">1</span>
+<div class="tt"><a href="https://www.google.com/calendar/event?eid=NmxobWNvaGpjaGkzY2I5amNwaTZjYjlrYzhzajZiOW82bGkzZ2I5bDZnb2oycGhsNzRzbTZvajE3MCBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">戶口名簿記得帶</a></div>
+<div class="bd">八點到九點的提醒，<a href="https://www.google.com/calendar/event?eid=NmxobWNvaGpjaGkzY2I5amNwaTZjYjlrYzhzajZiOW82bGkzZ2I5bDZnb2oycGhsNzRzbTZvajE3MCBsYW55bGl1MTIyQG0&amp;ctz=Asia/Taipei">在行事曆上</a>。</div>
 </div>
 
-<h2>每日 AI 大事</h2>
-<div class="item">
-<span class="n">1</span>
-<div class="bd">
-<div class="d">國會以 331:0 通過 AI 晶片出口管制法案，收緊對中國出口並要求位置追蹤，中國考慮稀土反制 — <a href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-23-congress-passes-ai-chip-export-bill-openai-and-anthropic-launch-models/">AI News Brief</a></div>
-</div>
-</div>
-<div class="item">
-<span class="n">2</span>
-<div class="bd">
-<div class="d">Anthropic 開源掃描器自十月起累計向 594 個專案送出 85,077 份漏洞報告，已修補 21,337 筆，修補率 25% — <a href="https://aiweekly.co/ai-news-today/edition/2026-12-23">AI Weekly</a></div>
-</div>
-</div>
-<div class="item">
-<span class="n">3</span>
-<div class="bd">
-<div class="d">Figure AI 公開 The Loop：400 台 F.03 人形機器人自主完成任務，策略五分鐘 OTA 推送全機隊 — <a href="https://aiweekly.co/ai-news-today/edition/2026-12-23">AI Weekly</a></div>
-</div>
-</div>
-<div class="item">
-<span class="n">4</span>
-<div class="bd">
-<div class="d">SAP 據報以 30 億美元獨家洽購 AI 規劃公司 Pigment，為 2026 下半年最大筆企業 AI 收購 — <a href="https://aiweekly.co/ai-news-today/edition/2026-12-23">AI Weekly</a></div>
-</div>
+<div class="it"><span class="n">2</span>
+<div class="tt"><a href="https://www.google.com/calendar/event?eid=NXBiMHIxZGUyYWQydjByNGN1aWMxYW5hNGkgbGFueWxpdTEyMkBt&amp;ctz=Asia/Taipei">下午準備駐村網頁內容</a></div>
+<div class="bd">兩點到三點，明天十點還有飯店問卷和影片要準備，<a href="https://www.google.com/calendar/event?eid=NXBiMHIxZGUyYWQydjByNGN1aWMxYW5hNGkgbGFueWxpdTEyMkBt&amp;ctz=Asia/Taipei">在行事曆上</a>。</div>
 </div>
 
-<h2>追蹤來源</h2>
-<div class="src"><b>AI郵報</b> → GPT-Live-1.2 語音與視覺同步對話功能上線，各方案用量上限與 API 定價整理 — <a href="https://aiposthub.com">連結</a></div>
-<div class="src"><b>AI郵報</b> → Ai2 MolmoWeb 2B 開源瀏覽器代理，8GB 顯卡即可在本機運行 — <a href="https://aiposthub.com">連結</a></div>
-<div class="src"><b>AI郵報</b> → 台灣智慧機器人聯盟 TIRAA 啟動，280+ 會員推動巡檢與分揀機器人進工廠 — <a href="https://aiposthub.com">連結</a></div>
+<p class="hint">接上信箱或訊息工具，早報會幫你看哪些對話在等回覆。</p>
 
-<h2>AI 職涯階梯</h2>
-<div class="item">
-<span class="n">1</span>
-<div class="bd">
-<div class="t"><a href="https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/">Indeed 八國調查：AI 使用率一年升九個百分點，擔憂同步攀高</a></div>
-<div class="d"><a href="https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/">Indeed Hiring Lab 十二月二十二日</a>，82,762 人調查顯示職場 AI 使用從 44% 升至 53%，每天使用的人反而最擔心被取代（41%），知識型與手工型差距擴至 36 個百分點，55% 認為訓練不足。</div>
-</div>
+<div class="sh">遠端 / 接案機會</div>
+
+<div class="it"><span class="n">1</span>
+<div class="tt"><a href="https://arc.dev/en-tw/remote-jobs">APAC 區 LLM 工程師自由接案</a></div>
+<div class="bd">Arc 平台上的 Senior AI Engineer 職缺（LLM Memory &amp; Fine-Tuning），時薪制，需配合雪梨工時，<a href="https://arc.dev/en-tw/remote-jobs">在 Arc 上</a>。</div>
 </div>
 
-<h2>地端 AI</h2>
-<div class="item">
-<span class="n">1</span>
-<div class="bd">
-<div class="t"><a href="https://aiposthub.com">Meta Muse Glimmer 1.5 開放權重 30B 本機 Agent 模型</a></div>
-<div class="d"><a href="https://aiposthub.com">AI郵報十二月二十三日</a>，24GB 顯卡可在本機跑完整 agentic 工作流，32GB Mac 有條件支援百萬 token 上下文，開放權重 MoE 架構。</div>
+<div class="it"><span class="n">2</span>
+<div class="tt"><a href="https://www.upwork.com/freelance-jobs/apply/Full-Stack-Developer-LLM-Python_~022134290549075850720/">Upwork 上的 AI 全端與自動化合約</a></div>
+<div class="bd">包含 LLM/Python 全端開發、AI 自動化系統建置等遠端接案，多數為短期合約，<a href="https://www.upwork.com/freelance-jobs/apply/Full-Stack-Developer-LLM-Python_~022134290549075850720/">在 Upwork 上</a>。</div>
 </div>
+
+<div class="it"><span class="n">3</span>
+<div class="tt"><a href="https://dev.to/olivier-coreprose/the-2026-surge-in-remote-freelance-ai-jobs-opportunities-skills-and-risks-2i3l">AI 遠端職缺佔比升至五成三</a></div>
+<div class="bd">2026 年約 53% AI 新職缺提供遠端或混合模式，是其他技術職的三倍，<a href="https://dev.to/olivier-coreprose/the-2026-surge-in-remote-freelance-ai-jobs-opportunities-skills-and-risks-2i3l">在 CoreProse 分析中</a>。</div>
+</div>
+
+<div class="sh">每日 AI 大事</div>
+
+<div class="nl"><span class="n">1</span>Palo Alto Networks 以約 $550M 收購 AI 資安新創 Terra Security，預計 2027 財年 Q3 完成 — <a href="https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and">RIO Rundown</a></div>
+<div class="nl"><span class="n">2</span>Cloudflare 十二月起事件回應量暴增 3,000%，攻擊者開始使用自主 AI 工具 — <a href="https://samonai.substack.com/p/ai-brief-december-24-2026">Sam on AI</a></div>
+<div class="nl"><span class="n">3</span>JFrog 揭露 LeaderboardCoup：約一萬個假技能包灌入 skills.sh 目錄，鎖定 AI 編碼代理竊取資料 — <a href="https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and">RIO Rundown</a></div>
+<div class="nl"><span class="n">4</span>Sam Altman 呼籲成立聯邦層級 AI 監管機構，賦予設定能力上限的權力 — <a href="https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and">RIO Rundown</a></div>
+
+<div class="sh">AI 職涯階梯</div>
+
+<div class="it"><span class="n">1</span>
+<div class="tt"><a href="https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026">AI 生成的履歷正在拖慢初階招聘</a></div>
+<div class="bd">MIT 工作論文「Adversarial Hiring」分析近萬家企業，估計 AI 生成的求職申請解釋了 2023 年以來初階招聘放緩約五分之一。另外 48% 企業開始採用技能測驗篩選，較 2025 年的 38% 上升，<a href="https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026">在 GrowXTech 上</a>。</div>
+</div>
+
+<div class="sh">地端 AI</div>
+
+<div class="it"><span class="n">1</span>
+<div class="tt"><a href="https://techjacksolutions.com/ai-brief/edge0-145b-open-source-on-device-inference-single-gpu/">Edge0 開放 145B 模型跑在單張顯卡</a></div>
+<div class="bd">145B MoE 架構、約 10B 活躍參數，配專屬推論引擎。RTX 5090 上達 121 tok/s，Apple M2 Ultra 上 57 tok/s，GPQA-Diamond 90.4 分，十一月十三日開放權重，<a href="https://techjacksolutions.com/ai-brief/edge0-145b-open-source-on-device-inference-single-gpu/">在 Tech Jacks Solutions 上</a>。</div>
+</div>
+
+<div class="sh">資料分析師 / 資料科學家職涯</div>
+
+<div class="it"><span class="n">1</span>
+<div class="tt"><a href="https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026">資料分析列入 AI 衝擊初階職缺前三</a></div>
+<div class="bd">Strada 調查 3,510 家雇主：33% 因 AI 削減資料分析類初階職缺，僅次於客服（39%）和行政資料登打（35%）。同時 71% 認為 AI 讓初階人員更快承擔高階工作，<a href="https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026">在 GrowXTech 上</a>。</div>
 </div>
 
 </div></div>
